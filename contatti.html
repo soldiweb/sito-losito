@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contattaci • Losito Services</title>
+  <meta name="description" content="Contatta Losito Services: indirizzo, telefono, orari e modulo di contatto.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- LOGO BAR -->
+  <div class="logobar">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="assets/logo-ls.png" alt="Losito Services"></a>
+    </div>
+  </div>
+
+  <!-- NAVBAR (toggle mobile con CSS) -->
+  <div class="navwrap">
+    <div class="container row">
+      <input id="menu-toggle" type="checkbox" aria-label="Apri/chiudi menu">
+      <label class="nav-toggle-label" for="menu-toggle">☰</label>
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="su-di-noi.html">Su di noi</a></li>
+        <li><a href="pratiche-svolte.html">Pratiche Svolte</a></li>
+        <li class="active"><a href="contatti.html" aria-current="page">Contattaci</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero section">
+    <div class="container center">
+      <h1>Semplifica la tua vita oggi stesso.</h1>
+      <p>Fatti aiutare a portare a termine le pratiche “tediose” da noi in modo che tu possa usare il tuo nuovo tempo facendo le cose che più ti piacciono.</p>
+      <p class="mt-28"><a class="btn" href="mailto:agenzialosito@libero.it">✉️ agenzialosito@libero.it</a></p>
+    </div>
+  </header>
+
+  <!-- CONTATTI -->
+  <main class="section contact contact-bg">
+    <div class="container">
+      <div class="grid grid-2 gap-24 align-stretch">
+
+        <!-- Form -->
+        <section class="card" aria-labelledby="scrivici">
+          <h2 id="scrivici">Scrivici</h2>
+          <p class="mt-28">Ti rispondiamo entro 1 giorno lavorativo.</p>
+
+          <!-- Sostituisce Contact Form 7 -->
+          <form class="mt-28" action="mailto:agenzialosito@libero.it" method="post" enctype="text/plain" novalidate>
+            <label for="nome">Nome e Cognome</label>
+            <input id="nome" name="Nome" type="text" autocomplete="name" required>
+
+            <label class="mt-28" for="email">Email</label>
+            <input id="email" name="Email" type="email" autocomplete="email" required>
+
+            <label class="mt-28" for="tel">Telefono</label>
+            <input id="tel" name="Telefono" type="tel" inputmode="tel" autocomplete="tel">
+
+            <label class="mt-28" for="msg">Messaggio</label>
+            <textarea id="msg" name="Messaggio" rows="6" required></textarea>
+
+            <div class="mt-28">
+              <button type="submit" class="btn btn--alt">Invia richiesta</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Info rapide -->
+        <aside class="grid gap-24">
+          <section class="card" aria-labelledby="trovaci">
+            <h2 id="trovaci">Trovaci<span class="text-white"></span></h2>
+            <p class="mt-28"><strong>Via Michele Morelli 38</strong><br>80141 – Napoli</p>
+            <p class="mt-28">
+              <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=40.860487,14.266083&z=17">Apri in Google Maps</a>
+            </p>
+          </section>
+
+          <section class="card" aria-labelledby="chiamaci">
+            <h2 id="chiamaci">Chiamaci.</h2>
+            <p class="mt-28"><a class="btn" href="tel:+39081295192">081295192</a></p>
+          </section>
+
+          <section class="card" aria-labelledby="orari">
+            <h2 id="orari">Orari di apertura.</h2>
+            <p class="mt-28"><strong>Lunedì – Venerdì</strong><br>8:30 – 18:00</p>
+            <p class="mt-28">[Chiusi dalle 13:30 – 15:00]</p>
+          </section>
+        </aside>
+
+      </div>
+
+      <!-- Mappa -->
+      <div class="map-box mt-34" aria-label="Mappa">
+        <iframe
+          class="map-iframe"
+          title="Mappa Losito Services"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=40.860487,14.266083&z=17&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </main>
+
+  <!-- CTA finale -->
+  <section class="cta-banner section--tight">
+    <div class="container">
+      <div class="wrap">
+        <div class="big">Hai una pratica urgente? Possiamo iniziare oggi.</div>
+        <a class="btn btn--alt" href="tel:+39081295192">Chiama ora</a>
+      </div>
+    </div>
+  </section>
+
+  <footer role="contentinfo">
+    <div class="container foot">
+      <div class="made">FATTO CON <span aria-hidden="true">♥️</span> A NAPOLI</div>
+      <ul class="mini-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="su-di-noi.html">Su di noi</a></li>
+        <li><a href="pratiche-svolte.html">Pratiche Svolte</a></li>
+        <li><a href="contatti.html">Contattaci</a></li>
+      </ul>
+      <div class="social">
+        <a href="https://www.facebook.com/lositoservices/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

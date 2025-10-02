@@ -1,0 +1,32 @@
+# Robots.txt for Losito Services
+# Per proteggere i robot dai contenuti sensibili e indicare i percorsi importanti
+
+User-agent: *
+Allow: /
+Crawl-delay: 1
+
+# Sitemap indicazione
+Sitemap: https://www.lositoservices.it/sitemap.xml
+
+# Directory sensibili da bloccare
+Disallow: /cgi-bin/
+Disallow: /private/
+Disallow: /admin/
+
+# File da non indicizzare
+Disallow: /*.pdf
+Disallow: /*.doc
+
+# Mobile-friendly directive
+User-agent: Googlebot-Mobile
+Allow: /
+
+# Bing bot
+User-agent: Bingbot
+Crawl-delay: 1
+Allow: /
+
+# Yandex
+User-agent: YandexBot
+Crawl-delay: 1
+Allow: /
